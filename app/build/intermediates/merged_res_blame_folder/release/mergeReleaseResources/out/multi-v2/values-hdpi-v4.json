@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.alexis.iptvfiretv.app-mergeReleaseResources-26:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/Users/alexisortega/.gradle/caches/transforms-4/38077b9b687aa6b10fa729f51f9833ba/transformed/appcompat-1.7.0/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

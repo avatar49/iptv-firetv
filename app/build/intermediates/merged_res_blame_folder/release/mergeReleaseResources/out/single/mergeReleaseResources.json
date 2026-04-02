@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.alexis.iptvfiretv.app-release-28:/layout_activity_main.xml.flat",
+        "source": "com.alexis.iptvfiretv.app-main-29:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.alexis.iptvfiretv.app-release-28:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.alexis.iptvfiretv.app-main-29:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.alexis.iptvfiretv.app-release-28:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.alexis.iptvfiretv.app-main-29:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.alexis.iptvfiretv.app-release-28:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.alexis.iptvfiretv.app-main-29:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.alexis.iptvfiretv.app-release-28:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.alexis.iptvfiretv.app-main-29:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.alexis.iptvfiretv.app-release-28:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.alexis.iptvfiretv.app-main-29:/mipmap-hdpi/ic_launcher.png"
+    }
+]

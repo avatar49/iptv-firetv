@@ -1,0 +1,7 @@
+R_DEF: Internal format may change without notice
+local
+id player_view
+id web_view
+layout activity_main
+mipmap ic_launcher
+string app_name
